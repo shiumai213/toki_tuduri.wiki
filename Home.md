@@ -1,2 +1,3 @@
-Uncaught ReferenceError: sendMessage is not defined
-    at HTMLButtonElement.onclick ((index):10:37)
+ゴキブリのオナニー、G（自慰）
+
+マグロRyo、super競る
